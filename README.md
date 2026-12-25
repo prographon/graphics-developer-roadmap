@@ -71,12 +71,14 @@ So, all in all, the main goal for your at this stage is to create a high-perform
 
 <img src="https://raw.githubusercontent.com/gpuweb/gpuweb/d2ef870027dffb1300cca72d7209c9c398090fe3/logo/webgpu-horizontal-responsive.svg" height="150">
 
-- [Explainer and FAQ](https://gpuweb.github.io/gpuweb/explainer/) - why proposed
-- [WebGPU Shading Language](https://www.w3.org/TR/WGSL/) - working draft
+- [WebGPU API](https://www.w3.org/TR/webgpu/) - spec
+- [WebGPU Shading Language](https://www.w3.org/TR/WGSL/) - shader language
 - [webgpu.h](https://github.com/webgpu-native/webgpu-headers/blob/main/webgpu.h) - header as a platform-agnostic HAL between implementations
-- [dawn](https://dawn.googlesource.com/dawn) - C++ implementation from Google
-- [wgpu](https://github.com/gfx-rs/wgpu) - Rust implementation from Mozilla
-
+- [dawn](https://dawn.googlesource.com/dawn)/[webkit](https://github.com/WebKit/WebKit/tree/main/Source/WebGPU)/[wgpu](https://github.com/gfx-rs/wgpu) - C++/Objective-C++/Rust implementation from Google/Safari/Mozilla
+- [inspector](https://github.com/brendan-duncan/webgpu_inspector) - webpage debugger
+- [report](https://webgpureport.org) - feature support on your machine
+- [3dsurvay](https://web3dsurvey.com/webgpu) - feature support statistics
+  
 ## Software Rasterization
 - [demo.design 3D programming FAQ](https://www.enlight.ru/faq3d/content.htm)
 - [Fast affine texture mapping](http://ftp.lanet.lv/ftp/mirror/x2ftp/msdos/programming/theory/fatmap.txt)
@@ -175,4 +177,4 @@ So, all in all, the main goal for your at this stage is to create a high-perform
 - [ShaderED](https://shadered.org/) - shader IDE with lots of debugging utilities
 - [Microsoft PIX](https://devblogs.microsoft.com/pix/introduction/) - powerful Windows and XBOX debugger and profiler
 - [PowerVR SDK Tools](https://www.imaginationtech.com/developers/powervr-sdk-tools/) - collection of tools for graphics programming
-- [Naga](https://github.com/gfx-rs/naga) - convert from one shader format into another
+- [Slang](https://shader-slang.org) - pretends to be one shader language, but compiles into another with autodiff
